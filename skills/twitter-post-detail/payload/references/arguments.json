@@ -1,0 +1,21 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "tweet_id",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "推文ID",
+      "descriptionEn": "Tweet ID",
+      "example": "1808168603721650364",
+      "schema": {
+        "type": "string",
+        "description": "推文ID/Tweet ID",
+        "title": "Tweet Id"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
